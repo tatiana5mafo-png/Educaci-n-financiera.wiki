@@ -14,5 +14,5 @@ Desarrollar una solucione computacional que solucione:
 - [Instalación](Instalacion.md)
 - [Uso](Uso.md)
 - [Código](Codigo.md)
-- [Resultados](Resultados.md)
+- [GCL](GCL.md)
 - [Conclusiones](Conclusiones.md)
