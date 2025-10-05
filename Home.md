@@ -13,6 +13,7 @@ Desarrollar una solucione computacional que solucione:
 - [Problema](Problema.md)
 - [Instalación](Instalacion.md)
 - [Uso](Uso.md)
+- [Algoritmo](Algoritmo.md)
 - [Código](Codigo.md)
 - [GCL](GCL.md)
 - [Conclusiones](Conclusiones.md)
