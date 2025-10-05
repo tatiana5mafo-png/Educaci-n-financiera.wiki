@@ -1,4 +1,4 @@
-## 2. ¿Qué hago con este algoritmo y dónde se clasifica?  
+##¿Qué hago con este algoritmo y dónde se clasifica?  
 
 **Clasificación:**  
 El algoritmo de la Mochila 0/1 pertenece a la familia de la **Programación Dinámica**, dentro de la categoría de **algoritmos de optimización**.  
