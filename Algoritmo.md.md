@@ -1,0 +1,3 @@
+- [Contexto: ¿Qué es su algoritmo?](Contexto: ¿Qué es su algoritmo?.md)
+- [Clasificación](Clasificación.md)
+- [Aplicación](Aplicación.md)
